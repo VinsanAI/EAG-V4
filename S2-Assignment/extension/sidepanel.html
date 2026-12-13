@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page-to-Action & Summary</title>
+  <link rel="stylesheet" href="sidepanel.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>Page-to-Action</h1>
+      <p class="subtitle">Summarize &amp; extract tasks from any page</p>
+    </header>
+
+    <div class="controls">
+      <button id="analyzeBtn" class="btn btn-primary">Analyze Page / Selection</button>
+      <button id="pickBtn" class="btn btn-secondary">Pick Section</button>
+    </div>
+
+    <div id="statusBar" class="status hidden"></div>
+
+    <details id="thinkingBox" class="thinking-box hidden" open>
+      <summary>Agent Thinking</summary>
+      <pre id="thinkingText" class="thinking-text"></pre>
+    </details>
+
+    <main id="result" class="result hidden">
+      <div class="meta-row">
+        <span id="contentTypeBadge" class="badge">article</span>
+        <span id="sourceModeBadge" class="badge badge-muted">page</span>
+      </div>
+
+      <h2 id="resultTitle" class="result-title"></h2>
+
+      <section class="card">
+        <h3>TL;DR</h3>
+        <p id="tldrText"></p>
+      </section>
+
+      <section class="card">
+        <h3>Key Points</h3>
+        <ul id="keyPointsList" class="points-list"></ul>
+      </section>
+
+      <section class="card">
+        <div class="section-header">
+          <h3>Action Items</h3>
+          <button id="copyMdBtn" class="btn-link">Copy Markdown</button>
+        </div>
+        <ul id="actionItemsList" class="actions-list"></ul>
+        <p id="noActionsMsg" class="muted hidden">No specific action items found.</p>
+      </section>
+    </main>
+  </div>
+  <script src="sidepanel.js"></script>
+</body>
+</html>
